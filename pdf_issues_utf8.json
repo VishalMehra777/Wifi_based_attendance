@@ -1,0 +1,9 @@
+﻿Analyzing attendance_wifi...                                    
+
+warning - Unused import: 'dart:typed_data' - lib\services\pdf_report_service.dart:1:8 - unused_import
+   info - The imported package 'intl' isn't a dependency of the importing package - lib\services\pdf_report_service.dart:5:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:intl/intl.dart' - lib\services\pdf_report_service.dart:5:8 - uri_does_not_exist
+  error - The method 'DateFormat' isn't defined for the type 'PdfReportService' - lib\services\pdf_report_service.dart:37:23 - undefined_method
+  error - The method 'DateFormat' isn't defined for the type 'PdfReportService' - lib\services\pdf_report_service.dart:38:23 - undefined_method
+  error - The method 'DateFormat' isn't defined for the type 'PdfReportService' - lib\services\pdf_report_service.dart:45:39 - undefined_method
+

@@ -1,0 +1,6 @@
+﻿Analyzing attendance_database.dart...                           
+
+   info - The imported package 'path' isn't a dependency of the importing package - lib\database\attendance_database.dart:4:8 - depend_on_referenced_packages
+  error - The argument type 'DateTime' can't be assigned to the parameter type 'Expression<DateTime>'.  - lib\database\attendance_database.dart:38:39 - argument_type_not_assignable
+  error - The argument type 'DateTime' can't be assigned to the parameter type 'Expression<DateTime>'.  - lib\database\attendance_database.dart:38:46 - argument_type_not_assignable
+

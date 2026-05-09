@@ -1,0 +1,5 @@
+﻿Analyzing attendance_wifi...                                    
+
+warning - The operand can't be 'null', so the condition is always 'true' - lib\services\wifi_scan_service.dart:16:20 - unnecessary_null_comparison
+warning - The '!' will have no effect because the receiver can't be null - lib\services\wifi_scan_service.dart:17:19 - unnecessary_non_null_assertion
+
